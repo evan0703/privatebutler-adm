@@ -1,0 +1,25 @@
+
+.login-view.data-v-e4e4508d{
+	position: fixed;
+	top:0;
+	right: 0;
+	left: 0;
+	bottom: 0;
+	background-color: #FFFFFF;
+	z-index: 999;
+	animation: post-list-row-e4e4508d .3s;
+}
+@keyframes post-list-row-e4e4508d {
+0% {top:100%}
+100%{top:0}
+}
+.login-button.data-v-e4e4508d{
+	position:absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+}
+.login-view button.data-v-e4e4508d{
+	margin: 70rpx;
+	width: 400rpx;
+}

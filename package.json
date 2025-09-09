@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@sinonjs/text-encoding": "^0.7.2",
+    "js-md5": "^0.7.3",
+    "lodash.clonedeep": "^4.5.0",
+    "moment": "^2.29.3",
+    "wx-drag-img": "^0.1.3"
+  }
+}

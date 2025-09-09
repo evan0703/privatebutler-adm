@@ -1,0 +1,174 @@
+
+.loading[data-v-683de266] {
+		width: 1.25rem;
+		height: 1.25rem;
+		margin: 0 auto;
+		border: 0.15625rem solid #cecccc;
+		border-radius: 50%;
+		border-top-color: transparent;
+		animation: name-683de266 1s linear infinite;
+}
+@keyframes name-683de266 {
+from {
+			transform: rotate(0);
+}
+to {
+			transform: rotate(360deg);
+}
+}
+
+
+body{background-color: #f3f3f3;
+		font-size: 0.875rem;
+}
+.Manage{
+	padding: 0.625rem 0.625rem 0 0;
+	text-align: right;
+}
+.ship-address{
+	display: flex;
+	border-radius: 0.625rem;
+	overflow: hidden;
+	background-color: #FFFFFF;
+	margin: 0.625rem 0.625rem;
+	justify-content: space-between;
+	padding: 0.625rem 0.625rem;
+	font-size: 0.875rem;
+}
+.address-title{
+	color: #999999;
+}
+.address-detail{
+	flex: 1;
+	align-items: flex-end;
+	display: flex;
+	flex-direction: column;
+}
+.address-text{
+	margin: 0 0.3125rem;
+}
+.ship-list{
+	border-radius: 0.625rem;
+	background-color: #FFFFFF;
+	margin: 0.3125rem 0.625rem;
+	overflow: hidden;
+}
+.SH-view{
+	background-color: #FFFFFF;
+	display: flex;
+	padding: 0.3125rem 0.625rem;
+	font-size: 0.875rem;
+	/* margin: 20rpx 0; */
+}
+.SH-icon{
+	height: 3.75rem;
+	display: flex;
+	align-items: center;
+}
+.SH-img{
+	width: 3.75rem;
+	height: 3.75rem;
+	padding: 0 0.625rem;
+}
+.SH-img uni-image{
+	width: 3.75rem;
+	height: 3.75rem;
+	border-radius: 0.21875rem;
+}
+.SH-right{
+	flex: 1;
+}
+.SH-zhankai{
+	background-color: #fafafa;
+	color: #bdbdbd;
+	display: inline-block;
+	margin: 0.3125rem 0 0.625rem 0;
+	padding: 0.15625rem 0.3125rem;
+	font-size: 0.8125rem;
+}
+.SH-zhankai uni-image{
+	width: 0.625rem;
+	height: 0.625rem;
+	padding-left: 0.3125rem;
+}
+.SH-price{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+.SH-price uni-view:nth-child(1){
+	color: #ff4b70;
+	font-weight: bold;
+}
+.SH-amount{
+	display: flex;
+	align-items: center;
+	flex: 1;
+	justify-content: flex-end;
+}
+.SH-amount uni-image{
+	width: 1.25rem;
+	height: 1.25rem;
+}
+.SH-amount uni-text{
+	padding: 0 0.9375rem;
+}
+.del-type{
+	display: flex;
+	justify-content: space-between;
+	margin: 0.625rem 0.625rem;
+	padding: 0.3125rem 0.625rem;
+	border-radius: 0.625rem;
+	overflow: hidden;
+	background-color: #FFFFFF;
+}
+.type-text{
+	color: #999999;
+}
+.type-sele{
+	display: flex;
+	justify-content: flex-end;
+}
+/* .type-sele text{
+	margin: 0rpx 20rpx;
+} */
+
+/* 底部购物车 */
+.SH-bottom{
+	background-color: #ffffff;
+	position: fixed;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	height: 3.125rem;
+	padding: 0 0.625rem;
+	display: flex;
+	align-items: center;
+	font-size: 1rem;
+}
+.SH-bottom uni-text{
+	display: block;
+}
+.space{
+	padding: 0 0.46875rem;
+}
+.SH-total{
+	flex: 1;
+	color: #dd4055;
+	font-weight: bold;
+}
+.SH-settle{
+	background-color: #ea445a;
+	padding: 0.625rem 2.8125rem;
+	border-radius: 1.25rem;
+	color: #FFFFFF;
+}
+.cut-apart{
+	width: 0.21875rem;
+	height: 0.9375rem;
+	background-color: #dadada;
+}
+.prevent_btn{
+	opacity: 0.4;
+	pointer-events: none;
+}

@@ -1,0 +1,37 @@
+lockfileVersion: 5.4
+
+specifiers:
+  '@sinonjs/text-encoding': ^0.7.2
+  js-md5: ^0.7.3
+  lodash.clonedeep: ^4.5.0
+  moment: ^2.29.3
+  wx-drag-img: ^0.1.3
+
+dependencies:
+  '@sinonjs/text-encoding': 0.7.2
+  js-md5: 0.7.3
+  lodash.clonedeep: 4.5.0
+  moment: 2.29.4
+  wx-drag-img: 0.1.3
+
+packages:
+
+  /@sinonjs/text-encoding/0.7.2:
+    resolution: {integrity: sha512-sXXKG+uL9IrKqViTtao2Ws6dy0znu9sOaP1di/jKGW1M6VssO8vlpXCQcpZ+jisQ1tTFAC5Jo/EOzFbggBagFQ==}
+    dev: false
+
+  /js-md5/0.7.3:
+    resolution: {integrity: sha512-ZC41vPSTLKGwIRjqDh8DfXoCrdQIyBgspJVPXHBGu4nZlAEvG3nf+jO9avM9RmLiGakg7vz974ms99nEV0tmTQ==}
+    dev: false
+
+  /lodash.clonedeep/4.5.0:
+    resolution: {integrity: sha512-H5ZhCF25riFd9uB5UCkVKo61m3S/xZk1x4wA6yp/L3RFP6Z/eHH1ymQcGLo7J3GMPfm0V/7m1tryHuGVxpqEBQ==}
+    dev: false
+
+  /moment/2.29.4:
+    resolution: {integrity: sha512-5LC9SOxjSc2HF6vO2CyuTDNivEdoz2IvyJJGj6X8DJ0eFyfszE0QiEd+iXmBvUP3WHxSjFH/vIsA0EN00cgr8w==}
+    dev: false
+
+  /wx-drag-img/0.1.3:
+    resolution: {integrity: sha512-Y7LyNMSB/hXMwj3tEjLZN+xBDqOvZKJbKNV/r27M0vrrGMdALVqM5hDG7FWl7nriKVG0Ug31VkmIm9q9EXCvfg==}
+    dev: false

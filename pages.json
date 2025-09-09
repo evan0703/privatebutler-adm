@@ -1,0 +1,229 @@
+{
+	"easycom": {
+	// 下载安装的方式需要前面的"@/"，npm安装的方式无需"@/"
+	// 下载安装方式
+	// "^u-(.)": "@/uview-ui/components/u-$1/u-$1.vue"
+	// npm安装方式
+	"^u-(.)": "uview-ui/components/u-$1/u-$1.vue"
+	},
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/login/login",
+			"style": {
+				"navigationBarTitleText": "欢迎进入私人管家",
+				"navigationBarBackgroundColor": "#fefefe"
+			}
+		},
+		{
+			"path": "pages/my-page/my-page",
+			"style": {
+				"navigationBarTitleText": "我的",
+				"navigationBarBackgroundColor": "#fefefe"
+			}
+		},
+		{
+			"path": "pages/staff-admin/staff",
+			"style": {
+				"navigationBarTitleText": "员工管理",
+				"navigationBarBackgroundColor": "#ededed"
+			}
+		},					
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationStyle": "custom",
+				"enablePullDownRefresh":true
+			}
+		},
+		
+		{
+			"path": "pages/order/order",
+			"style": {
+				"navigationStyle": "custom",
+				"enablePullDownRefresh":true
+			}
+		},
+		{
+			"path": "pages/seckill-admin/seckill",
+			"style": {
+				"navigationBarTitleText": "秒杀管理",
+				"navigationBarBackgroundColor": "#fefefe"
+			}
+		},
+		{
+			"path": "pages/storeInf/storeInf",
+			"style": {
+				"navigationBarTitleText": "店铺信息",
+				"navigationBarBackgroundColor": "#fefefe"
+			}
+		},
+
+		{
+			"path": "pages/print/print",
+			"style": {
+				"navigationBarTitleText": "打印设置",
+				"navigationBarBackgroundColor": "#fefefe"
+			},
+			"enablePullDownRefresh": true
+		},
+		{
+			"path": "pages/deliver/deliver",
+			"style": {
+				"navigationBarTitleText": "发货",
+				"navigationBarBackgroundColor": "#fefefe"
+			}
+		},
+		{
+			"path": "pages/Re-address/address",
+			"style": {
+				"navigationBarTitleText": "退货地址",
+				"navigationBarBackgroundColor": "#fefefe"
+			}
+		},
+		{
+			"path": "pages/return/return",
+			"style": {
+				"navigationBarTitleText": "回收",
+				"navigationBarBackgroundColor": "#fefefe"
+			}
+		},
+		{
+			"path": "pages/order-detail/order-detail",
+			"style": {
+				"navigationBarTitleText": "订单明细",
+				"navigationBarBackgroundColor": "#fefefe"
+			}
+		},
+		{
+			"path": "pages/nearby-sight/marker-detail",
+			"style": {
+				"navigationBarTitleText": "地点介绍",
+				"navigationBarBackgroundColor": "#fefefe"
+			}
+		},
+		{
+			"path": "pages/Order-tracking/tracking",
+			"style": {
+				"navigationBarTitleText": "查看物流",
+				"navigationBarBackgroundColor": "#fefefe"
+			}
+		},
+		{
+			"path": "pages/refund-history/refund-history",
+			"style": {
+				"navigationBarTitleText": "售后详情",
+				"navigationBarBackgroundColor": "#fefefe"
+			}
+		},
+		{
+			"path": "pages/SearchOrder/searchOrder",
+			"style": {
+				"navigationBarTitleText": "搜索订单",
+				"navigationBarBackgroundColor": "#fefefe"
+			}
+		},
+		{
+			"path": "pages/banner-amdin/banner",
+			"style": {
+				"navigationBarTitleText": "横幅管理",
+				"navigationBarBackgroundColor": "#fefefe"
+			}
+		},
+		{
+			"path": "pages/goods-list/list",
+			"style": {
+				"navigationBarTitleText": "选择商品",
+				"navigationBarBackgroundColor": "#fefefe"
+			}
+		},
+		{
+			"path": "pages/commodity/commodity",
+			"style": {
+				"navigationBarTitleText": "商品管理",
+				"navigationBarBackgroundColor": "#fefefe",
+				"enablePullDownRefresh":true
+			}
+		},
+		{
+			"path": "pages/goods-admin/goods-update",
+			"style": {
+				"navigationBarTitleText": "商品修改",
+				"navigationBarBackgroundColor": "#fefefe"
+			}
+		},
+		{
+			"path": "pages/goods-admin/goods",
+			"style": {
+				"navigationBarTitleText": "上传商品",
+				"navigationBarBackgroundColor": "#fefefe"
+			}
+		},
+		{
+			"path": "pages/specs/specs",
+			"style": {
+				"navigationBarTitleText": "添加规格",
+				"navigationBarBackgroundColor": "#ededed"
+			}
+		},
+		{
+			"path": "pages/nearby-sight/nearby-sight",
+			"style": {
+				"navigationStyle": "custom",
+				"usingComponents": {
+				    
+				  }
+			}
+		},
+
+		{
+			"path": "pages/sort-admin/sort",
+			"style": {
+				"navigationBarTitleText": "分类管理",
+				"navigationBarBackgroundColor": "#fefefe"
+			}
+		}
+	],
+	
+	"globalStyle": {
+		// "navigationStyle": "custom",
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "待秀君",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8",
+		"onReachBottomDistance":100
+		
+	},
+	
+	"tabBar": {
+		"color": "#7A7E83",
+		"selectedColor": "#3cc51f",
+		"borderStyle": "black",
+		"backgroundColor": "#ffffff",
+		"list": [
+			{
+				"pagePath": "pages/index/index",
+				"iconPath": "static/tab/shouye-weixuan.png",
+				"selectedIconPath": "static/tab/shouye-yixuan.png",
+				"text": "首页"
+			},
+			{
+				"pagePath": "pages/commodity/commodity",
+				"iconPath": "static/tab/shangpin-weixuan.png",
+				"selectedIconPath": "static/tab/shangpin-yixuan.png",
+				"text": "商品"
+			},
+			{
+				"pagePath": "pages/order/order",
+				"iconPath": "static/tab/dingdan-weixuan.png",
+				"selectedIconPath": "static/tab/dingdan-yixuan.png",
+				"text": "订单"
+			},
+			{
+				"pagePath": "pages/my-page/my-page",
+				"iconPath": "static/tab/my-unselected.png",
+				"selectedIconPath": "static/tab/my.png",
+				"text": "我的"
+			}			
+		]
+	}
+}

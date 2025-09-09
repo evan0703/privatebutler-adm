@@ -1,0 +1,191 @@
+
+.login-view[data-v-b237504c]{
+	position: fixed;
+	top:0;
+	right: 0;
+	left: 0;
+	bottom: 0;
+	background-color: #FFFFFF;
+	z-index: 999;
+	animation: post-list-row-b237504c .3s;
+}
+@keyframes post-list-row-b237504c {
+0% {top:100%}
+100%{top:0}
+}
+.login-button[data-v-b237504c]{
+	position:absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+}
+.login-view uni-button[data-v-b237504c]{
+	margin: 2.1875rem;
+	width: 12.5rem;
+}
+
+
+body{
+	background-color: #f2f2f2;
+}
+.goods-top{
+	background-color: #FFFFFF;
+	padding: 0.625rem;
+}
+.pl-text{
+	font-weight: 100;
+}
+.goods-top uni-input{
+	padding: 0.9375rem 0;
+	font-weight: bold;
+}
+.goods-image{
+	display: flex;
+	flex-wrap: wrap;
+}
+.goods-image uni-view{
+	width: calc(33.3% - 0.15625rem*2);
+	height: 6.25rem;
+	margin: 0.15625rem;
+}
+.goods-image uni-image{
+	width: 100%;
+	height: 100%;
+	display: block;
+	border-radius: 0.21875rem;
+}
+.upload-Image {
+	position: relative;
+}
+.upload-Image uni-image:nth-child(2){
+	width: 0.9375rem !important;
+	height: 0.9375rem !important;
+	position: absolute;
+	top: 0;
+	right: 0;
+}
+/* 视频 */
+.goods-video{
+	margin-top: 1.25rem;
+	font-weight: bold;
+}
+.video-title{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 0.625rem;
+}
+.video-title uni-image{
+	width: 1.09375rem;
+	height: 1.09375rem;
+	display: block;
+}
+.goods-video uni-video{
+	height: 12.5rem;
+	width: 100%;
+}
+/* 所属分类 */
+.sort-title uni-text:nth-child(1){
+	flex: 1;
+}
+.sort-title uni-text:nth-child(2){
+	padding-right: 0.625rem;
+}
+/* 价格，库存 */
+.price-stock uni-view{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 0.625rem;
+}
+.price-stock uni-view:nth-child(1){
+	padding-bottom: 0.625rem;
+}
+.price-stock uni-text:nth-child(1){
+	flex: 1;
+}
+.price-stock uni-input{
+	padding: 0 0.625rem;
+	text-align: right;
+}
+.I-style{
+	color: #a8a8a8;
+	font-size: 0.875rem !important;
+}
+/* 规格 */
+.specs-view{
+	background-color: #FFFFFF;
+	margin: 1.25rem 0.625rem;
+	border-radius: 0.25rem;
+}
+.specs-title uni-image{
+	width: 1.09375rem;
+	height: 1.09375rem;
+	display: block;
+}
+.specs-title{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 0.625rem;
+	font-weight: bold;
+}
+.specs-image uni-image{
+	width: 100%;
+	height: 100%;
+	display: block;
+	border-radius: 0.25rem;
+}
+.specs-image{
+	padding: 0.625rem;
+}
+.detail-image{
+	position: relative;
+}
+.detail-image uni-image:nth-child(1){
+	width: 100%;
+	height: 100%;
+	display: block;
+}
+.detail-image uni-image:nth-child(2){
+	width: 1.25rem;
+	height: 1.25rem;
+	position: absolute;
+	top: 0.15625rem;
+	right: 0.15625rem;
+}
+/* 已选规格 */
+.S-flex{
+	display: flex;
+	align-items: center;
+}
+.S-flex uni-image{
+	width: 3.125rem;
+	height: 3.125rem;
+	display: block;
+	border-radius: 0.25rem;
+}
+.Se-specs{
+	padding: 0.625rem;
+	border-bottom: 0.03125rem solid #e6e6e6;
+}
+.S-top{
+	flex: 1;
+}
+.S-top uni-view:nth-child(1){
+	padding-bottom: 0.3125rem;
+}
+.S-right uni-text{
+	padding: 0 0.625rem;
+}
+.S-stock{
+	color: #c3c3c3;
+}
+.S-price{
+	font-weight: bold;
+}
+/* 底部 */
+.back{
+	background-color: #fafafa !important;
+	padding-top: 0.3125rem !important;
+}

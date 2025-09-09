@@ -1,0 +1,119 @@
+
+.loading[data-v-683de266] {
+		width: 1.25rem;
+		height: 1.25rem;
+		margin: 0 auto;
+		border: 0.15625rem solid #cecccc;
+		border-radius: 50%;
+		border-top-color: transparent;
+		animation: name-683de266 1s linear infinite;
+}
+@keyframes name-683de266 {
+from {
+			transform: rotate(0);
+}
+to {
+			transform: rotate(360deg);
+}
+}
+
+
+.sort-view[data-v-24105262]{
+	display: flex;
+}
+.sort-left[data-v-24105262]{
+	width: 6.25rem;
+	text-align: center;
+	background-color: #f6f6f6;
+	height: 100vh;
+	position: fixed;
+	left: 0;
+	top: 0;
+	bottom: 0;
+}
+.sort-left uni-text[data-v-24105262]{
+	display: block;
+	color: #5f5f5f;
+	padding: 0.625rem 0;
+	border-bottom: 1px solid #FFFFFF;
+	font-size: 0.875rem;
+}
+.addto[data-v-24105262]{
+	background-color: #FFFFFF;
+	font-weight: bold;
+}
+/* 右边 */
+.sort-right[data-v-24105262]{
+	margin: 0 0.625rem 0 6.875rem;
+	flex: 1;
+}
+.Com-image uni-image[data-v-24105262]{
+	display: block;
+	width: 4.6875rem;
+	height: 4.6875rem;
+	border-radius: 0.3125rem;
+}
+.Commodity uni-text[data-v-24105262]{
+	display: block;
+}
+.Commodity[data-v-24105262]{
+	margin-bottom: 1.5625rem;
+}
+.Com-detail[data-v-24105262]{
+	display: flex;
+}
+.Com-price[data-v-24105262]{
+	flex: 1;
+	padding-left: 0.625rem;
+}
+.Com-title[data-v-24105262]{
+	font-weight: bold;
+}
+.stock-view[data-v-24105262]{
+	padding: 0.3125rem 0;
+	color: #c1c1c1;
+	font-size: 0.8125rem;
+}
+.Real-price[data-v-24105262]{
+	color: #b1865b;
+	font-weight: bold;
+}
+.Button-rig[data-v-24105262]{
+	display: flex;
+	justify-content: flex-end;
+	padding-top: 0.625rem;
+}
+.Button-rig uni-text[data-v-24105262]{
+	border-radius: 0.21875rem;
+	padding: 0.21875rem 0.625rem;
+	margin-left: 0.625rem;
+	font-size: 0.8125rem;
+}
+.shelf-true[data-v-24105262]{
+	color: #FFFFFF;
+	background-color: #E64340;
+}
+.shelf-false[data-v-24105262]{
+	background-color: #F8F8F8;
+	color: rgba(0, 0, 0, 0.2);
+}
+/* 底部 */
+.manage[data-v-24105262]{
+	position: fixed;
+	bottom: 0;
+	right: 0;
+	left: 6.25rem;
+	display: flex;
+	justify-content: space-between;
+}
+.manage uni-text[data-v-24105262]{
+	width: 50%;
+	text-align: center;
+	padding: 0.625rem 0;
+}
+.manage uni-text[data-v-24105262]:nth-child(1){
+	background-color: antiquewhite;
+}
+.manage uni-text[data-v-24105262]:nth-child(2){
+	background-color: aliceblue;
+}

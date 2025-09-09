@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "退货地址",
+  "navigationBarBackgroundColor": "#fefefe",
+  "usingComponents": {
+    "address": "./component/new-address"
+  }
+}

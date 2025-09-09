@@ -1,0 +1,176 @@
+
+.search-mar.data-v-2da3b3ed{
+	margin: 0 20rpx;
+	display: flex;
+	align-items: center;
+}
+.search-mar view.data-v-2da3b3ed:nth-child(2){
+	height: 70rpx;
+	line-height: 70rpx;
+	padding-left: 30rpx;
+}
+.search-input.data-v-2da3b3ed{
+	display: flex;
+	flex-direction: row;
+	flex: 1;
+	position: relative;
+}
+.search-input image.data-v-2da3b3ed{
+	width: 35rpx;
+	height: 35rpx;
+	position: absolute;
+	left: 20rpx;
+	align-self: center;
+}
+.search-input input.data-v-2da3b3ed{
+	background-color: #f4f4f4;
+	width: 100%;
+	height: 70rpx;
+	padding: 0 20rpx 0 75rpx;
+	border-radius: 8rpx;
+}
+/* 历史记录 */
+.history image.data-v-2da3b3ed{
+	display: block;
+	width: 30rpx;
+	height: 30rpx;
+}
+.history.data-v-2da3b3ed{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin: 40rpx 20rpx;
+	font-size: 30rpx;
+	font-weight: bold;
+}
+.history-text.data-v-2da3b3ed{
+	display: flex;
+	flex-wrap: wrap;
+	margin: 0 20rpx;
+}
+.history-text text.data-v-2da3b3ed{
+	background-color: #f4f4f4;
+	margin: 0 20rpx 20rpx 0;
+	border-radius: 7rpx;
+	padding: 10rpx 20rpx;
+	font-size: 28rpx;
+}
+/* 按钮 */
+.order-button.data-v-2da3b3ed{
+	display: flex;
+	justify-content: flex-end;
+}
+.order-button text.data-v-2da3b3ed{
+	padding: 15rpx 35rpx;
+	margin-left: 20rpx;
+	border-radius: 20rpx;
+}
+.order-button-a.data-v-2da3b3ed{
+	border: 1rpx solid #d7d8d8;
+	color: #8b8c90;
+}
+.order-button-b.data-v-2da3b3ed{
+	background-color: #ea4050;
+	color: #FFFFFF;
+}
+
+
+/* shangcheng_xk/pages/order/myorder/myorder.wxss */
+/* 订单标题开始 */
+.order-title.data-v-2da3b3ed{
+	display: flex;
+	justify-content: space-between;
+	font-size: 30rpx;
+	padding: 15rpx 15rpx;
+	background-color: #fff;
+}
+.active.data-v-2da3b3ed{
+	font-weight: bold;
+	border-bottom: 8rpx solid #ff6700;
+	padding:0 15rpx 10rpx 15rpx;
+}
+/* 订单标题结束 */
+/* 订单内容开始 */
+.order-item.data-v-2da3b3ed{
+	color: #333;
+	padding: 15rpx;
+	margin: 15rpx 15rpx;
+	border-radius: 10rpx;
+	font-size: 30rpx;
+	background-color: #fff;
+}
+.order-status.data-v-2da3b3ed{
+	font-size: 28rpx;
+	display: flex;
+	justify-content: space-between;
+}
+.goods-item.data-v-2da3b3ed{
+	display: flex;
+	align-items: center;
+	border-bottom: 2rpx solid #f6f6f6;
+	margin: 15rpx 0;
+}
+.goods-thumb.data-v-2da3b3ed{
+	width: 150rpx;
+		height: 150rpx;
+		display: block;
+		border-radius: 8rpx;
+}
+.goods-info.data-v-2da3b3ed{
+	margin-left: 15rpx;
+	flex: 1;
+}
+.goods-title.data-v-2da3b3ed{
+	display: flex;
+	flex-direction: column;
+	margin-top: 15rpx;
+}
+.goods-title text.data-v-2da3b3ed:nth-child(1){
+	font-weight: bold;
+}
+.goods-title text.data-v-2da3b3ed:nth-child(2){
+	color: #999;
+	font-size: 26rpx;
+}
+.goods-sale.data-v-2da3b3ed{
+	display: flex;
+	justify-content: space-between;
+	margin: 10rpx 0;
+}
+.goods-price text.data-v-2da3b3ed:nth-child(1){
+	font-size: 26rpx;
+	color: #f00;
+}
+.goods-price text.data-v-2da3b3ed:nth-child(2){
+	font-weight: bold;
+	color: #f00;
+}
+.order-total.data-v-2da3b3ed{
+	text-align: right;
+	font-size: 28rpx;
+	margin: 10rpx 0;
+}
+.order-total text.data-v-2da3b3ed:nth-child(3){
+	color: #f00;
+	font-size: 32rpx;
+	font-weight: bold;
+}
+.order-operation.data-v-2da3b3ed{
+	text-align: right;
+	margin: 15rpx 0 10rpx 0;
+}
+.order-operation text.data-v-2da3b3ed:nth-child(1){
+	background-color: #c6c6c6;
+	color: #666;
+	padding: 5rpx 30rpx;
+	border-radius: 30rpx;
+	text-align: center;
+	margin-right: 30rpx;
+}
+.order-operation text.data-v-2da3b3ed:nth-child(2){
+	background-color: #ff6700;
+	padding: 5rpx 30rpx;
+	border-radius: 30rpx;
+	text-align: center;
+}
+/* 订单内容结束 */

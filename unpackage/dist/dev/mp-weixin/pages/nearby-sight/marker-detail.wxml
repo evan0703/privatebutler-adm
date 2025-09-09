@@ -1,0 +1,1 @@
+<view><block wx:for="{{a}}" wx:for-item="item" wx:key="b"><image src="{{item.a}}" mode="widthFix" style="width:100%"></image></block></view><view style="height:200rpx"></view><view class="newly-added-view"><view class="newly-added" bindtap="{{b}}">准备出发</view></view>

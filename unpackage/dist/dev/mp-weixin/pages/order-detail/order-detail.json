@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "订单明细",
+  "navigationBarBackgroundColor": "#fefefe",
+  "usingComponents": {
+    "loading": "../public-view/loading"
+  }
+}

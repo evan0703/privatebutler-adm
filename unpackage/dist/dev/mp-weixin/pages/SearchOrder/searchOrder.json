@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "搜索订单",
+  "navigationBarBackgroundColor": "#fefefe",
+  "usingComponents": {
+    "loading": "../public-view/loading"
+  }
+}

@@ -1,0 +1,195 @@
+
+.loading[data-v-683de266] {
+		width: 1.25rem;
+		height: 1.25rem;
+		margin: 0 auto;
+		border: 0.15625rem solid #cecccc;
+		border-radius: 50%;
+		border-top-color: transparent;
+		animation: name-683de266 1s linear infinite;
+}
+@keyframes name-683de266 {
+from {
+			transform: rotate(0);
+}
+to {
+			transform: rotate(360deg);
+}
+}
+
+
+.search-mar[data-v-c9665918]{
+	margin: 0 0.625rem;
+	display: flex;
+	align-items: center;
+}
+.search-mar uni-view[data-v-c9665918]:nth-child(2){
+	height: 2.1875rem;
+	line-height: 2.1875rem;
+	padding-left: 0.9375rem;
+}
+.search-input[data-v-c9665918]{
+	display: flex;
+	flex-direction: row;
+	flex: 1;
+	position: relative;
+}
+.search-input uni-image[data-v-c9665918]{
+	width: 1.09375rem;
+	height: 1.09375rem;
+	position: absolute;
+	left: 0.625rem;
+	align-self: center;
+}
+.search-input uni-input[data-v-c9665918]{
+	background-color: #f4f4f4;
+	width: 100%;
+	height: 2.1875rem;
+	padding: 0 0.625rem 0 2.34375rem;
+	border-radius: 0.25rem;
+}
+/* 历史记录 */
+.history uni-image[data-v-c9665918]{
+	display: block;
+	width: 0.9375rem;
+	height: 0.9375rem;
+}
+.history[data-v-c9665918]{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin: 1.25rem 0.625rem;
+	font-size: 0.9375rem;
+	font-weight: bold;
+}
+.history-text[data-v-c9665918]{
+	display: flex;
+	flex-wrap: wrap;
+	margin: 0 0.625rem;
+}
+.history-text uni-text[data-v-c9665918]{
+	background-color: #f4f4f4;
+	margin: 0 0.625rem 0.625rem 0;
+	border-radius: 0.21875rem;
+	padding: 0.3125rem 0.625rem;
+	font-size: 0.875rem;
+}
+/* 按钮 */
+.order-button[data-v-c9665918]{
+	display: flex;
+	justify-content: flex-end;
+}
+.order-button uni-text[data-v-c9665918]{
+	padding: 0.46875rem 1.09375rem;
+	margin-left: 0.625rem;
+	border-radius: 0.625rem;
+}
+.order-button-a[data-v-c9665918]{
+	border: 0.03125rem solid #d7d8d8;
+	color: #8b8c90;
+}
+.order-button-b[data-v-c9665918]{
+	background-color: #ea4050;
+	color: #FFFFFF;
+}
+
+
+/* shangcheng_xk/pages/order/myorder/myorder.wxss */
+/* 订单标题开始 */
+.order-title[data-v-c9665918]{
+	display: flex;
+	justify-content: space-between;
+	font-size: 0.9375rem;
+	padding: 0.46875rem 0.46875rem;
+	background-color: #fff;
+}
+.active[data-v-c9665918]{
+	font-weight: bold;
+	border-bottom: 0.25rem solid #ff6700;
+	padding:0 0.46875rem 0.3125rem 0.46875rem;
+}
+/* 订单标题结束 */
+/* 订单内容开始 */
+.order-item[data-v-c9665918]{
+	color: #333;
+	padding: 0.46875rem;
+	margin: 0.46875rem 0.46875rem;
+	border-radius: 0.3125rem;
+	font-size: 0.9375rem;
+	background-color: #fff;
+}
+.order-status[data-v-c9665918]{
+	font-size: 0.875rem;
+	display: flex;
+	justify-content: space-between;
+}
+.goods-item[data-v-c9665918]{
+	display: flex;
+	align-items: center;
+	border-bottom: 0.0625rem solid #f6f6f6;
+	margin: 0.46875rem 0;
+}
+.goods-thumb[data-v-c9665918]{
+	width: 4.6875rem;
+		height: 4.6875rem;
+		display: block;
+		border-radius: 0.25rem;
+}
+.goods-info[data-v-c9665918]{
+	margin-left: 0.46875rem;
+	flex: 1;
+}
+.goods-title[data-v-c9665918]{
+	display: flex;
+	flex-direction: column;
+	margin-top: 0.46875rem;
+}
+.goods-title uni-text[data-v-c9665918]:nth-child(1){
+	font-weight: bold;
+}
+.goods-title uni-text[data-v-c9665918]:nth-child(2){
+	color: #999;
+	font-size: 0.8125rem;
+}
+.goods-sale[data-v-c9665918]{
+	display: flex;
+	justify-content: space-between;
+	margin: 0.3125rem 0;
+}
+.goods-price uni-text[data-v-c9665918]:nth-child(1){
+	font-size: 0.8125rem;
+	color: #f00;
+}
+.goods-price uni-text[data-v-c9665918]:nth-child(2){
+	font-weight: bold;
+	color: #f00;
+}
+.order-total[data-v-c9665918]{
+	text-align: right;
+	font-size: 0.875rem;
+	margin: 0.3125rem 0;
+}
+.order-total uni-text[data-v-c9665918]:nth-child(3){
+	color: #f00;
+	font-size: 1rem;
+	font-weight: bold;
+}
+.order-operation[data-v-c9665918]{
+	text-align: right;
+	margin: 0.46875rem 0 0.3125rem 0;
+}
+.order-operation uni-text[data-v-c9665918]:nth-child(1){
+	background-color: #c6c6c6;
+	color: #666;
+	padding: 0.15625rem 0.9375rem;
+	border-radius: 0.9375rem;
+	text-align: center;
+	margin-right: 0.9375rem;
+}
+.order-operation uni-text[data-v-c9665918]:nth-child(2){
+	background-color: #ff6700;
+	padding: 0.15625rem 0.9375rem;
+	border-radius: 0.9375rem;
+	text-align: center;
+}
+/* 订单内容结束 */

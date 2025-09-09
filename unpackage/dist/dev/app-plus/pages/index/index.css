@@ -1,0 +1,66 @@
+
+body{background-color: #f4f4f4;}
+.Top-view{
+	height: 10.3125rem;
+	position: relative;
+	background-image: linear-gradient(to top, #9be15d 0%, #00e3ae 100%);
+}
+.profit-view{
+	background-color: #FFFFFF;
+	position: absolute;
+	left: 0.625rem;
+	right: 0.625rem;
+	border-radius: 0.3125rem;
+	padding: 0.625rem;
+}
+.profit-num{
+	display: flex;
+	flex-direction: column;
+	padding-bottom: 0.3125rem;
+}
+.profit-num uni-text:nth-child(2){
+	font-size: 1.25rem;
+	padding-top: 0.3125rem;
+}
+.profit-sale{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+.profit-sale uni-view{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.profit-sale uni-view uni-text:nth-child(1){
+	color: #a7a7a7;
+	padding-bottom: 0.3125rem;
+}
+.profit-sale uni-view uni-text:nth-child(2){
+	font-weight: bold;
+}
+.Gong-ge{
+	background-color: #FFFFFF;
+	margin: 0 0.625rem 0.625rem 0.625rem;
+	border-radius: 0.3125rem;
+	display: flex;
+	flex-wrap: wrap;
+	position: absolute;
+	left: 0;
+	right: 0;
+	color: #555555;
+}
+.Gong-ge uni-image{
+	width: 1.71875rem;
+	height: 1.71875rem;
+	display: block;
+	margin-bottom: 0.625rem;
+}
+.Gong-ge uni-view{
+	width: calc(25% - 0.3125rem*2);
+	margin: 0.625rem 0.3125rem;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+

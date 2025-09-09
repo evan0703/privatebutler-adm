@@ -1,0 +1,48 @@
+
+.content {}
+body {
+		color: #333;
+		font-size: 0.875rem;
+}
+uni-button {
+		margin: 0.3125rem;
+}
+.devices_summary {
+		margin-top: 0.15625rem;
+		padding: 0.625rem;
+		font-size: 0.9375rem;
+}
+.device_list {
+		margin: 0.15625rem 0.625rem 0.15625rem 0.625rem;
+		border: 0.03125rem solid #ddd;
+		border-radius: 0.3125rem;
+		background-color: #FdFdFd;
+		min-height: 0;
+		max-height: 12.5rem;
+		width: 21.875rem;
+}
+.device_item {
+		border-bottom: 0.03125rem solid #ddd;
+		padding: 0.625rem;
+		color: #666;
+}
+.device_item_hover {
+		background-color: rgba(0, 0, 0, .1);
+}
+.connected_info {
+		position: fixed;
+		bottom: 0;
+		width: 100%;
+		background-color: #F0F0F0;
+		padding: 10px;
+		padding-bottom: 20px;
+		margin-bottom: env(safe-area-inset-bottom);
+		font-size: 14px;
+		min-height: 100px;
+		box-shadow: 0px 0px 3px 0px;
+}
+.connected_info .operation {
+		position: absolute;
+		display: inline-block;
+		right: 30px;
+}

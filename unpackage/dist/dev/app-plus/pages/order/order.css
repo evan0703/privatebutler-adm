@@ -1,0 +1,236 @@
+
+.loading[data-v-683de266] {
+		width: 1.25rem;
+		height: 1.25rem;
+		margin: 0 auto;
+		border: 0.15625rem solid #cecccc;
+		border-radius: 50%;
+		border-top-color: transparent;
+		animation: name-683de266 1s linear infinite;
+}
+@keyframes name-683de266 {
+from {
+			transform: rotate(0);
+}
+to {
+			transform: rotate(360deg);
+}
+}
+
+
+body{
+	background-color: #f4f4f4;
+}
+.search-back{
+	background-color: #FFFFFF;
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	z-index: 99;
+}
+.search-input{
+	background: #f3f3f3;
+	border-radius: 1.5625rem;
+	margin-left: 0.625rem;
+	display: flex;
+	flex-direction: row;
+	flex: 1;
+	position: relative;
+}
+.search-input uni-input{
+	width: 100%;
+	font-size: 0.9375rem;
+	color: #ffffff;
+	padding-left: 2.5rem;
+}
+.search-input uni-image{
+	width: 1.5625rem;
+	height: 1.5625rem;
+	align-self: center;
+	padding-left: 0.625rem;
+}
+
+/* 按钮 */
+.order-button{
+	display: flex;
+	justify-content: flex-end;
+}
+.order-button uni-text{
+	padding: 0.3125rem 0.625rem;
+	margin-left: 0.625rem;
+	border-radius: 1.25rem;
+	font-size: 0.75rem;
+}
+.order-button-a{
+	border: 0.03125rem solid #d7d8d8;
+	color: #8b8c90;
+}
+.order-button-b{
+	background-color: #ea4050;
+	color: #FFFFFF;
+}
+
+
+/* shangcheng_xk/pages/order/myorder/myorder.wxss */
+/* 订单标题开始 */
+.order-title{
+	display: flex;
+	justify-content: space-between;
+	font-size: 0.9375rem;
+	padding: 0.46875rem 0.46875rem;
+	background-color: #fff;
+}
+.active{
+	font-weight: bold;
+	border-bottom: 0.25rem solid #ff6700;
+	padding:0 0.46875rem 0.3125rem 0.46875rem;
+}
+/* 订单标题结束 */
+/* 订单内容开始 */
+.order-item{
+	color: #333;
+	padding: 0.46875rem;
+	margin: 0.46875rem 0.46875rem;
+	border-radius: 0.3125rem;
+	font-size: 0.9375rem;
+	background-color: #fff;
+}
+.order-status{
+	font-size: 0.875rem;
+	display: flex;
+	justify-content: space-between;
+}
+.image-list{
+	display: flex;
+	padding: 0.3125rem 0.3125rem;
+	border-radius: 0.625rem;
+	margin: 0.625rem 0;
+	justify-content:flex-start;
+	background-color:#efefef;
+	overflow:scroll;
+}
+.image-container{
+	margin: 0.3125rem 0.3125rem;
+	display: flex;
+	align-items: center;
+}
+.image-item{
+	height:3.75rem;
+	background-color: #ffffff;
+	padding: 0.3125rem 0.3125rem;
+	border-radius: 0.625rem;
+}
+.goods-item{
+	display: flex;
+	align-items: center;
+	border-bottom: 0.0625rem solid #f6f6f6;
+	margin: 0.46875rem 0;
+}
+.goods-thumb{
+	width: 4.6875rem;
+		height: 4.6875rem;
+		display: block;
+		border-radius: 0.25rem;
+}
+.goods-info{
+	margin-left: 0.46875rem;
+	flex: 1;
+}
+.goods-title{
+	display: flex;
+	flex-direction: column;
+	margin-top: 0.46875rem;
+}
+.goods-title uni-text:nth-child(1){
+	font-weight: bold;
+}
+.goods-title uni-text:nth-child(2){
+	color: #999;
+	font-size: 0.8125rem;
+}
+.goods-sale{
+	display: flex;
+	justify-content: space-between;
+	margin: 0.3125rem 0;
+}
+.goods-price uni-text:nth-child(1){
+	font-size: 0.8125rem;
+	color: #f00;
+}
+.goods-price uni-text:nth-child(2){
+	font-weight: bold;
+	color: #f00;
+}
+.order-total{
+	text-align: right;
+	font-size: 0.875rem;
+	margin: 0.3125rem 0;
+}
+.order-total uni-text:nth-child(3){
+	color: #f00;
+	font-size: 1rem;
+	font-weight: bold;
+}
+.order-operation{
+	text-align: right;
+	margin: 0.46875rem 0 0.3125rem 0;
+}
+.order-operation uni-text:nth-child(1){
+	background-color: #c6c6c6;
+	color: #666;
+	padding: 0.15625rem 0.9375rem;
+	border-radius: 0.9375rem;
+	text-align: center;
+	margin-right: 0.9375rem;
+}
+.order-operation uni-text:nth-child(2){
+	background-color: #ff6700;
+	padding: 0.15625rem 0.9375rem;
+	border-radius: 0.9375rem;
+	text-align: center;
+}
+/* 订单内容结束 */
+
+
+/* 运单号 */
+.Waybill-view{
+	position:absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	width: 12.5rem;
+	height: 6.25rem;
+	background-color: #FFFFFF;
+	padding: 0.625rem;
+	border-radius: 0.3125rem;
+}
+.Waybill-view uni-button{
+	margin: inherit;
+}
+.Waybill-view uni-view{
+	display: flex;
+	justify-content: space-between;
+	position: absolute;
+	bottom: 0.625rem;
+	left: 0.625rem;
+	right: 0.625rem;
+}
+.Re-flex{
+	display: flex;
+	align-items: center;
+}
+.Re-name uni-text:nth-child(1){
+	font-weight: bold;
+	padding-right: 0.625rem;
+}
+.Re-name uni-text:nth-child(2){
+	color: #8c8c8c;
+}
+.order-add{
+	background-color: #fafafa;
+	font-size: 0.625rem;
+	color: #767676;
+	padding: 0.3125rem;
+	border-radius: 0.28125rem;
+}

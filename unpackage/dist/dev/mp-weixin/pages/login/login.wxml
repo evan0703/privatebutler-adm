@@ -1,0 +1,1 @@
+<view wx:if="{{a}}" class="login-view data-v-e4e4508d"><view class="login-button data-v-e4e4508d"><button class="data-v-e4e4508d" type="primary" bindtap="{{b}}">登陆</button></view></view>
